@@ -5,8 +5,8 @@ license: MIT
 metadata:
   description-reviewed: "2026-11-10"
   author: ice-ninja
-  version: "3.0.0"
-  updated: "2026-11-10"
+  version: "3.1.0"
+  updated: "2026-12-07"
   tags: "social, writing, marketing, ai-tells"
 tags:
   - DOMAIN
@@ -50,7 +50,8 @@ request makes it irrelevant (for example, no thumbnail for a Reddit post).
 5. **Remove AI tells.** Apply the top five below, then scan against the
    "Current-Model Tells (2026)" table in `references/ai-tells.md`.
 6. **Run the refinement passes.** Attack the draft from five perspectives
-   and revise after each.
+   and revise after each. On a casual platform, finish with the lowercase
+   trick (under "AI tells" below).
 7. **Package.** For video, write two or three title and thumbnail variants
    that make different promises (YouTube tests pick by watch time).
 8. **Check disclosure.** Apply the disclosure rules below before handing
@@ -177,6 +178,24 @@ humanize-writing skill if installed (`references/humanize-integration.md`).
 Never promise that a rewrite evades AI detectors; detector vendors now
 target "humanized" text. Substance and the author's real voice are what
 both readers and platform classifiers reward.
+
+### The lowercase trick
+
+A small finishing move with an outsized effect: publish the post in all
+lowercase. Models capitalize perfectly by default and people typing on a
+phone often do not, so lowercase reads as hand-typed.
+
+- Lowercase everything: sentence starts, "i", names. Keep URLs, @handles,
+  hashtags and code exact.
+- Apply it last, after the refinement passes. It massages the surface, so
+  the hook, the claim and the lived detail still have to be there.
+- One capitalized WORD then works as emphasis, because it is the only one.
+- Fits: X posts and replies, Reddit and YouTube comments, TikTok and Reels
+  captions. Skip it for LinkedIn, Hacker News, the first line of a Threads
+  post (it is read as a headline), email subjects, titles and thumbnails,
+  and any account whose voice is formal.
+- It is a voice choice, not a disguise or a detector bypass: the disclosure
+  rules below apply the same way.
 
 ## Refinement passes
 

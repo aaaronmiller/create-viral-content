@@ -64,7 +64,7 @@ run five refinement passes, package variants, and check disclosure.
 
 | File | Purpose |
 |---|---|
-| `SKILL.md` | Workflow, platform rules, hooks, titles, top AI tells, ethics and disclosure |
+| `SKILL.md` | Workflow, platform rules, hooks, titles, top AI tells, the lowercase trick, ethics and disclosure |
 | `references/platform-updates-2026.md` | Dated 2026 ranking, anti-AI and disclosure changes with sources |
 | `references/ai-tells.md` | 100+ AI tells, including current-model tells (2026) |
 | `references/platform-templates.md` | Templates for Reddit, X, LinkedIn, YouTube, TikTok, Instagram, email |
@@ -95,8 +95,8 @@ public-interest content from 2026-08-02).
 
 | Field | Value |
 |---|---|
-| Version | 3.0.0 |
-| Updated | 2026-11-10 |
+| Version | 3.1.0 |
+| Updated | 2026-12-07 |
 | Author | ice-ninja |
 | License | MIT |
 | Format | Agent Skills (SKILL.md with name, description, license, metadata) |
