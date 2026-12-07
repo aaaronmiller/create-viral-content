@@ -3,11 +3,13 @@
 ## [3.1.0] - 2026-12-07
 
 ### Added
-- The lowercase trick, under "AI tells": publish a casual post in all
-  lowercase as a last finishing pass, because models capitalize perfectly by
-  default and people typing on a phone often do not. It names where the
-  trick fits, where to skip it, and that the disclosure rules still apply.
-  Workflow step 6 points to it.
+- The lowercase trick, under "AI tells": put casual text in all lowercase as
+  a last finishing pass, because models capitalize perfectly by default and
+  people typing on a phone often do not. Length decides how much gets it:
+  short pieces take it whole, longer pieces only in sections (hook line,
+  aside, TL;DR, closer, single thread replies) with the body left in normal
+  capitals. It names where the trick fits, where to skip it, and that the
+  disclosure rules still apply. Workflow step 6 points to it.
 
 ## [3.0.0] - 2026-11-10
 

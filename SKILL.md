@@ -51,7 +51,8 @@ request makes it irrelevant (for example, no thumbnail for a Reddit post).
    "Current-Model Tells (2026)" table in `references/ai-tells.md`.
 6. **Run the refinement passes.** Attack the draft from five perspectives
    and revise after each. On a casual platform, finish with the lowercase
-   trick (under "AI tells" below).
+   trick, whole or by section depending on length (under "AI tells"
+   below).
 7. **Package.** For video, write two or three title and thumbnail variants
    that make different promises (YouTube tests pick by watch time).
 8. **Check disclosure.** Apply the disclosure rules below before handing
@@ -181,19 +182,27 @@ both readers and platform classifiers reward.
 
 ### The lowercase trick
 
-A small finishing move with an outsized effect: publish the post in all
-lowercase. Models capitalize perfectly by default and people typing on a
-phone often do not, so lowercase reads as hand-typed.
+A small finishing move with an outsized effect: put text in all lowercase.
+Models capitalize perfectly by default and people typing on a phone often
+do not, so lowercase reads as hand-typed. Weigh the length before using
+it: the shorter the block, the better it works.
 
-- Lowercase everything: sentence starts, "i", names. Keep URLs, @handles,
-  hashtags and code exact.
+- Short pieces take it whole: an X post or reply, a comment, a caption,
+  on-screen text.
+- Longer pieces get it in sections only: the hook line, a one-line aside,
+  the TL;DR, the closer, single replies inside a thread. Keep the body in
+  normal capitals; a long post in solid lowercase is tiring to read and
+  loses the scroller.
+- Inside a treated block, lowercase everything: sentence starts, "i",
+  names. Keep URLs, @handles, hashtags and code exact. Never mix cases
+  within one block.
 - Apply it last, after the refinement passes. It massages the surface, so
   the hook, the claim and the lived detail still have to be there.
 - One capitalized WORD then works as emphasis, because it is the only one.
-- Fits: X posts and replies, Reddit and YouTube comments, TikTok and Reels
-  captions. Skip it for LinkedIn, Hacker News, the first line of a Threads
-  post (it is read as a headline), email subjects, titles and thumbnails,
-  and any account whose voice is formal.
+- Fits casual platforms: X posts and replies, Reddit and YouTube comments,
+  TikTok and Reels captions. Skip it for LinkedIn, Hacker News, the first
+  line of a Threads post (it is read as a headline), email subjects,
+  titles and thumbnails, and any account whose voice is formal.
 - It is a voice choice, not a disguise or a detector bypass: the disclosure
   rules below apply the same way.
 
